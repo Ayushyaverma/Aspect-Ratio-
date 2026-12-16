@@ -1,0 +1,1 @@
+function e(){return{x:0,y:0,z:0,pitch:0,roll:0,yaw:0,reveal:0,spin:0,lamp:0,scale:1}}export{e as t};

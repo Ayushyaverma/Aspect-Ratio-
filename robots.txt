@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# Allow AI Search Crawlers for Generative Engine Optimization (GEO)
+User-agent: GPTBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://aspectratio.tech/sitemap.xml
