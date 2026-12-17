@@ -1,0 +1,1 @@
+var e=`/portfolio`,t=()=>e,n=t=>`${e}/${encodeURIComponent(t)}`;function r(t,n){let r=t.replace(/(?:index\.html)?\/?$/,``)||`/`;if(r.startsWith(`${e}/`)){let e=r.slice(11);if(e&&!e.includes(`/`))return decodeURIComponent(e)}return new URLSearchParams(n).get(`project`)?.trim()||null}export{t as n,n as r,r as t};
