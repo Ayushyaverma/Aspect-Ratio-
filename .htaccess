@@ -42,6 +42,11 @@ DirectorySlash Off
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule ^blog/[^/.]+$ /blog/index.html [L]
 
+  # vercel.json rewrite: /services/<id> -> services page
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^services/[^/.]+$ /services/index.html [L]
+
   # cleanUrls: serve /about from about/index.html
   RewriteCond %{REQUEST_FILENAME}/index.html -f
   RewriteRule ^(.+?)/?$ /$1/index.html [L]
