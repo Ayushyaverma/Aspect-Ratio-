@@ -1,0 +1,1 @@
+import{i as e,l as t,mn as n,n as r,pn as i}from"./Faqs-83jmxeWx.js";var a=n();i((0,a.jsxs)(t,{children:[(0,a.jsx)(e,{startOpen:!0,lead:!0}),(0,a.jsx)(r,{page:`contact`})]}));
