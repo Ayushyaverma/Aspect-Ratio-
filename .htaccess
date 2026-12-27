@@ -5,6 +5,8 @@ Options -Indexes -MultiViews
 DirectoryIndex index.html
 # /about must not be bounced to /about/ (vercel.json: trailingSlash false).
 DirectorySlash Off
+# An address with no page gets the site's own not-found page, not the host's (D-213).
+ErrorDocument 404 /404.html
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
