@@ -1,0 +1,1 @@
+import{i as e,l as t,mn as n,n as r,pn as i}from"./Faqs-DH4fmFtr.js";import{n as a,t as o}from"./TrustedBy-D-bfS2sH.js";var s=n();i((0,s.jsxs)(t,{children:[(0,s.jsx)(a,{lead:!0}),(0,s.jsx)(o,{}),(0,s.jsx)(r,{page:`testimonials`}),(0,s.jsx)(e,{})]}));
