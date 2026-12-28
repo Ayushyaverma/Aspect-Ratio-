@@ -1,0 +1,1 @@
+var e=e=>e&&`${e}${e.includes(`?`)?`&`:`?`}v=20261215`;export{e as t};
