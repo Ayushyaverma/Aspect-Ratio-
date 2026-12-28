@@ -9,7 +9,8 @@ namespace AspectRatio;
 ini_set('display_errors', '0');
 
 const INBOX = 'abhikansh@aspectratio.tech';
-const SITE = 'https://aspectratio.tech';
+/** Both addresses: a page opened before the move to www still posts from the bare one. */
+const SITES = ['https://www.aspectratio.tech', 'https://aspectratio.tech'];
 /** Per visitor in ten minutes, and in all per day: Hostinger itself stops at 100 a day. */
 const PER_VISITOR = 5;
 const PER_DAY = 80;
@@ -49,7 +50,7 @@ function send(array $post, array $server, int $now): array
     if (($server['REQUEST_METHOD'] ?? '') !== 'POST') {
         return [405, false];
     }
-    if (($server['HTTP_ORIGIN'] ?? '') !== SITE) {
+    if (!in_array($server['HTTP_ORIGIN'] ?? '', SITES, true)) {
         return [403, false];
     }
     // The hidden field: only a bot fills it. It is told the message went.
@@ -60,8 +61,9 @@ function send(array $post, array $server, int $now): array
     $phone = field($post, 'phone', 40);
     $email = field($post, 'email', 254);
     $message = field($post, 'message', 20000, true);
-    $digits = strlen((string) preg_replace('/\D/', '', $phone));
-    if ($name === '' || $digits < 7 || $digits > 15 || !filter_var($email, FILTER_VALIDATE_EMAIL) || $message === '') {
+    // The form's own rule (ContactForm.tsx): change both together.
+    $mobile = preg_match('/^(?:0091|91|0)?([6-9])(?!\1{9})\d{9}$/D', (string) preg_replace('/\D/', '', $phone));
+    if ($name === '' || !$mobile || !filter_var($email, FILTER_VALIDATE_EMAIL) || $message === '') {
         return [422, false];
     }
     if (!allowed($server['REMOTE_ADDR'] ?? '', $now)) {
