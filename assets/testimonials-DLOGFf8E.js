@@ -1,0 +1,1 @@
+import{l as e,u as t}from"./BrandMark-DjXFCBnP.js";import{c as n,t as r}from"./FinalCta-Br9P9xAc.js";import{n as i,t as a}from"./TrustedBy-CSLg6DtK.js";import{n as o}from"./Faqs-D6zl3P1j.js";var s=t();e((0,s.jsxs)(n,{children:[(0,s.jsx)(i,{lead:!0}),(0,s.jsx)(a,{}),(0,s.jsx)(o,{page:`testimonials`}),(0,s.jsx)(r,{})]}));

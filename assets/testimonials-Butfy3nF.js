@@ -1,1 +1,0 @@
-import{mn as e,o as t,pn as n,t as r}from"./FinalCta-g4xCT2WJ.js";import{n as i,t as a}from"./TrustedBy-BPyaKcx4.js";import{n as o}from"./Faqs-BSbAFXTs.js";var s=e();n((0,s.jsxs)(t,{children:[(0,s.jsx)(i,{lead:!0}),(0,s.jsx)(a,{}),(0,s.jsx)(o,{page:`testimonials`}),(0,s.jsx)(r,{})]}));
